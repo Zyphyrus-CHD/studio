@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod-1",
+      "description": "Premium Wireless Headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1545572624-da202f9eb4f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFkcGhvbmVzJTIwZWxlY3Ryb25pY3N8ZW58MHx8fHwxNzcyMjYyNzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones electronics"
+    },
+    {
+      "id": "prod-2",
+      "description": "Smart Fitness Watch",
+      "imageUrl": "https://images.unsplash.com/photo-1665860455423-166cab57c383?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWFydHdhdGNoJTIwZml0bmVzc3xlbnwwfHx8fDE3NzIyNjI3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch fitness"
+    },
+    {
+      "id": "prod-3",
+      "description": "Organic Cotton T-Shirt",
+      "imageUrl": "https://images.unsplash.com/photo-1719473442938-c605886ba1c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjbG90aGluZyUyMHNoaXJ0fGVufDB8fHx8MTc3MjI2Mjc4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clothing shirt"
+    },
+    {
+      "id": "prod-4",
+      "description": "Stainless Steel Water Bottle",
+      "imageUrl": "https://images.unsplash.com/photo-1536939459926-301728717817?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxib3R0bGUlMjB3YXRlcnxlbnwwfHx8fDE3NzIyNjI3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bottle water"
+    },
+    {
+      "id": "prod-5",
+      "description": "Ergonomic Office Chair",
+      "imageUrl": "https://images.unsplash.com/photo-1771520711516-4b677ab05542?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmdXJuaXR1cmUlMjBjaGFpcnxlbnwwfHx8fDE3NzIxODIxODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "furniture chair"
+    }
+  ]
 }
